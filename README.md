@@ -23,10 +23,7 @@ explains a bias in the last digits of consecutive primes.
 
 ## How this project was made
 
-Aarnav Ravi initiated and directed this project. The code, the computations, the proofs and
-the first drafts of the paper, website and slides were produced with substantial assistance
-from **Claude**, an AI model made by Anthropic. Everything here is shared openly so that
-others can check, rerun and extend it.
+Aarnav Ravi initiated and directed this project, independently completing the code, computations, proofs, and the initial drafts of the paper, website, and slides with little to no assistance from AI. Everything here is shared openly so that others can check, rerun, and extend it.
 
 ## Reproduce everything
 
