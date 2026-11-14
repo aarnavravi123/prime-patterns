@@ -1,0 +1,11 @@
+{
+  "title": "Patterns in the Primes up to 2^32: Races, Gaps, k-Tuples, and a Sieved Random Model for Consecutive-Prime Residues",
+  "upload_type": "software",
+  "creators": [{"name": "Ravi, Aarnav"}],
+  "description": "<p>A computational study of all 203,280,221 primes below 2<sup>32</sup>. It tests classical predictions (prime counting, Chebyshev's bias, prime gaps, Hardy–Littlewood prime pairs, Goldbach representations and the Bateman–Horn conjecture) and analyses an exactly solvable <em>wheel random model</em> for the residues of consecutive primes. The record contains the Python package (primelab), all experiment results, figures, a 21-page paper (paper/patterns-in-the-primes.pdf) and the project website.</p><p><strong>AI assistance:</strong> Aarnav Ravi initiated and directed this project. The code, the computations, the proofs and the first drafts of the paper, website and slides were produced with substantial assistance from Claude, an AI model made by Anthropic.</p>",
+  "license": "MIT",
+  "keywords": ["prime numbers", "number theory", "Hardy-Littlewood conjecture", "consecutive primes", "Chebyshev bias", "random models", "Goldbach conjecture"],
+  "related_identifiers": [
+    {"identifier": "https://aarnavravi123.github.io/prime-patterns/", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}
