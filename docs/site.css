@@ -68,9 +68,9 @@ a:active { color: var(--color-accent-2); }
 
 /* sections */
 .section { padding-block: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
-.section-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); margin-bottom: var(--space-xl); align-items: end; }
+.section-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); margin-bottom: var(--space-xl); align-items: start; }
 .section-head h2 { grid-column: 1 / span 6; color: var(--color-ink); }
-.section-head .intro { grid-column: 7 / span 6; display: grid; gap: var(--space-sm); }
+.section-head .intro { grid-column: 7 / span 6; display: grid; gap: var(--space-sm); padding-top: var(--space-xs); }
 .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); }
 .span-12 { grid-column: span 12; } .span-8 { grid-column: span 8; } .span-7 { grid-column: span 7; } .span-5 { grid-column: span 5; } .span-4 { grid-column: span 4; }
 
