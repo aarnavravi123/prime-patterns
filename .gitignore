@@ -3,3 +3,5 @@ __pycache__/
 .pytest_cache/
 *.pyc
 web/data.json
+.hallmark/
+docs/.hallmark/
